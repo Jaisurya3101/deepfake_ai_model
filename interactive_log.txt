@@ -1,0 +1,4 @@
+Cyber Safety AI - Interactive Mode
+Enter text to analyze (or 'exit' to quit)
+----------------------------------------
+Enter text: 

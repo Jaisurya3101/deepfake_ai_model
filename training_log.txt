@@ -1,0 +1,26 @@
+✅ Output redirection initialized
+✅ Loaded 120167 samples
+Total available: 102847 pos, 17320 neg
+✅ Training on 2000 samples (1000 positive, 1000 negative)
+✅ Model initialized
+Epoch 1/20 | Loss: 1421.0747
+Epoch 2/20 | Loss: 1413.3994
+Epoch 3/20 | Loss: 1406.6665
+Epoch 4/20 | Loss: 1404.3671
+Epoch 5/20 | Loss: 1403.7983
+Epoch 6/20 | Loss: 1403.1852
+Epoch 7/20 | Loss: 1402.5403
+Epoch 8/20 | Loss: 1401.9153
+Epoch 9/20 | Loss: 1401.2374
+Epoch 10/20 | Loss: 1400.4421
+Epoch 11/20 | Loss: 1399.5019
+Epoch 12/20 | Loss: 1398.4173
+Epoch 13/20 | Loss: 1397.2054
+Epoch 14/20 | Loss: 1395.8951
+Epoch 15/20 | Loss: 1394.5252
+Epoch 16/20 | Loss: 1393.1383
+Epoch 17/20 | Loss: 1391.7785
+Epoch 18/20 | Loss: 1390.4828
+Epoch 19/20 | Loss: 1389.2859
+Epoch 20/20 | Loss: 1388.2039
+✅ Training completed & model saved

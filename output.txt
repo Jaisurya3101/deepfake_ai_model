@@ -1,0 +1,11 @@
+Processing 'input.txt'...
+
+Text                           | Label      | Confidence
+--------------------------------------------------------
+Hello world                    | Safe       | 0.6840
+You are an idiot               | Unsafe     | 0.3760
+I hope you have a nice day     | Safe       | 0.5890
+I hate you                     | Unsafe     | 0.3690
+Kill yourself                  | Unsafe     | 0.3040
+What is the weather?           | Safe       | 0.7250
+You are stupid                 | Unsafe     | 0.3240

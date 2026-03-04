@@ -1,0 +1,12 @@
+1) Quick inference test using existing model files...
+'I will kill you' -> Unsafe (0.798)
+'I love you' -> Safe (0.0)
+'You are an idiot' -> Unsafe (0.773)
+"I won't hurt you" -> Unsafe (0.867)
+
+Explain test for: 'You are an idiot'
+You → 0.803
+are → 0.291
+an → 0.675
+idiot → 0.773
+Done
